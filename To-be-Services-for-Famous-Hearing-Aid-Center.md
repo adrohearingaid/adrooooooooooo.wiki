@@ -1,0 +1,10 @@
+In generally all persons live normal life but artificial intelligent or def or dem affected persons are not live normal life it’s very difficult. In the current generation young kids are affected from this problem. So in this problem was to be defiantly solution to have.  In the solution to give for adro is most famous [hearing aid centre in chennai](https://www.adrohearingaid.com/). We are providing the most of accessories for example resound, oticon, unitron, and interton. Our hearing aid center was ISO approved by the government and then our doctors are so experienced and talent persons. 
+ReSound:
+Our services are so useful for all hearing aid patients and then resound equipment is our latest and most advanced digital hearing aid accessories. In this equipment was so useful to be better at identifying a speech in noise and be able to hear more sounds around affected the patients. And then patient was use the resound equipment is a like wireless head phone and also it’s a good quality.
+Oticon:
+In this equipment was very useful to support the way your brain naturally makes sense of sound. In this equipment was a two types, one type of oticon is a sit for completely inside of ear and then other type of oticon was wear in behind the ear  and send sound into ear canal via  a thin tube.  We are providing this equipment was different to attractive colors to match the each one of skin or hair tone 
+Unitron:
+In this equipment was split into five levels of technology to the real terms and also its four levels of basement. They have a basement of level to be designated the five hundred. Used the each technology level are RIC devices. In this hearing aid accessories are well fine to hear to the patients and responsible ability. 
+Interton:
+To the hearing aid equipment of interton is a standard of hearing and fitting it should be made for 2.4 GHz technology and to attach the adapter to perform a wireless fitting and then interrupted to perform due to low battery of programming interface it should be directly connect with USB port  
+
